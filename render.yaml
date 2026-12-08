@@ -21,3 +21,13 @@ services:
         value: https://playwrigt-app.onrender.com
       - key: CLIENT_URL
         value: https://playwrigt-app.onrender.com
+      # Support chat through the ngrok tunnel to the Claude agent on the developer's Mac
+      # (SUPPORT_AGENT_*), or via OpenRouter (LLM_*). Set in the Render dashboard.
+      - key: SUPPORT_AGENT_URL
+        sync: false
+      - key: SUPPORT_AGENT_SECRET
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        sync: false

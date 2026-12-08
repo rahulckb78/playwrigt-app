@@ -24,7 +24,7 @@ app.use(express.json())
 app.get('/api/health', (req, res) => res.json({ ok: true }))
 app.use('/api/products', productsRouter)
 app.use('/api/orders', ordersRouter)
-// FAQ chatbot (Claude Agent SDK, local use only: see server/support/agent.js).
+// FAQ chatbot (ngrok tunnel to the local Claude agent, or OpenRouter: see server/support/agent.js).
 app.use('/api/support/chat', supportRouter)
 
 // Unknown /api routes must 404 as JSON instead of falling through to the SPA's index.html.

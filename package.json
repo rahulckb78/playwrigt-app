@@ -15,6 +15,7 @@
     "migrate": "node server/migrate-auth.js && node server/migrate.js",
     "seed": "node server/seed.js",
     "smoke": "node scripts/smoke.mjs",
+    "support-agent": "node server/support/local-agent-server.js",
     "lint": "oxlint",
     "preview": "vite preview",
     "test:e2e": "npm --prefix e2e test"
